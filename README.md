@@ -183,12 +183,6 @@ The tests cover:
 - Add data filtering and aggregation.
 - Improve error handling and visualization recommendations.
 
-## Security
-
-- API credentials are stored in environment variables.
-- The `.env` file must never be committed to Git.
-- The `.env.example` file provides a safe configuration template.
-
 ## Author
 
 **Nandish K**
